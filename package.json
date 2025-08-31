@@ -9,6 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@anthropic-ai/claude-code": "^1.0.98"
+    "@anthropic-ai/claude-code": "^1.0.98",
+    "express": "^5.1.0"
   }
 }
